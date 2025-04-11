@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Information</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .contact-info, .payment-options {
+            margin-bottom: 25px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+        }
+
+        .contact-info h2, .payment-options h2 {
+            margin-top: 0;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .qr-code-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .qr-code-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background-color: white;
+            border-radius: 4px;
+        }
+
+        .other-methods p {
+            margin-bottom: 10px;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 20px;
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Payment Information for "[Book Title]"</h1>
+        <p>Thank you for your interest in purchasing "[Book Title]"!</p>
+
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p>If you have any questions regarding your purchase, please feel free to contact us via:</p>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:your.email@preet.com">your.email@example.com</a></li>
+                <li><strong>Phone:</strong> [Your Phone Number (Optional)]</li>
+            </ul>
+        </div>
+
+        <div class="payment-options">
+            <h2>Payment Options</h2>
+            <p>Choose your preferred payment method below:</p>
+
+            <div class="qr-code-container">
+                <h3>Scan QR Code</h3>
+                <img src="data:image/png;base64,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" alt="Payment QR Code" width="200">
+                <p>Scan this QR code using your preferred UPI app to complete the payment.</p>
+            </div>
+
+            <div class="other-methods">
+                <h3>Other Payment Methods</h3>
+                <p><strong>UPI ID:</strong> your_upi_id@preet52451</p>
+                <p><strong>Bank Transfer:</strong></p>
+                <ul>
+                    <li>Account Name: [JASHANPREET SINGH]</li>
+                    <li>Account Number: [**********7887]</li>
+                    <li>Bank Name: [PUNJAB NATIONAL BANK]</li>
+                    <li>IFSC Code: [*******61]</li>
+                </ul>
+                <p><strong>[Other Payment Methods you accept, e.g., PayPal, etc.]</strong></p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

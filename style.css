@@ -1,0 +1,178 @@
+body {
+    font-family: sans-serif;
+    margin: 20px; /* More margin around the whole page */
+    background-color: #f8f8f8; /* Lighter background */
+    color: #333;
+    line-height: 1.6; /* Improved readability */
+}
+
+header {
+    background-color: #444; /* Slightly lighter header */
+    color: white;
+    padding: 15px 0; /* Adjust padding */
+    text-align: center;
+    margin-bottom: 20px; /* More space below header */
+    border-radius: 5px; /* Soft rounded corners */
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav ul li {
+    margin: 0 10px; /* Slightly less spacing */
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px; /* Adjust padding */
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    background-color: #666; /* Lighter hover */
+}
+
+.main-nav ul li a.active {
+    background-color: #0080c0; /* More beginner-friendly active color */
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd; /* Clearer border */
+    border-radius: 8px;
+}
+
+main h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333; /* Consistent text color */
+}
+
+/* Styling for the categories page */
+.categories-page .category-section {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #eee; /* Softer border */
+    border-radius: 5px;
+}
+
+.categories-page .category-section h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #0080c0; /* Consistent primary color */
+    font-size: 1.2em; /* Slightly larger heading */
+}
+
+.categories-page .category-section h2 a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.categories-page .category-section h2 span {
+    font-size: 1em;
+    margin-left: 5px;
+    color: #777; /* Muted emoji color */
+}
+
+.categories-page .book-suggestions {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4,1fr); /* Adjust min width */
+    justify-content: space-between;
+    gap: 15px;
+}
+.book-suggestions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px; 
+    list-style: none; 
+    padding: 0;}
+
+.categories-page .book-item {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #f0f0f0; /* Very light border */
+    border-radius: 5px;
+    padding: 10px; /* Less padding */
+    text-align: center;
+    background-color: #fff; /* White background for items */
+}
+
+.categories-page .book-item img {
+    max-width: 80%; /* Slightly smaller images */
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 3px;
+}
+
+.categories-page .book-details {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.categories-page .book-details h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 1em; /* Smaller title */
+    color: #333;
+}
+
+.categories-page .book-details h3 a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+.categories-page .book-details h3 a:hover {
+    color: #0080c0;
+}
+
+.categories-page .book-details .author,
+.categories-page .book-details .price,
+.categories-page .book-details .description {
+    margin-bottom: 5px; /* Less spacing */
+    color: #777;
+    font-size: 0.85em; /* Smaller text */
+}
+
+.categories-page .book-details .description {
+    flex-grow: 1;
+}
+
+.categories-page .book-details .add-to-cart {
+    background-color: #0080c0;
+    color: white;
+    border: none;
+    padding: 8px 12px; /* Smaller button */
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+    margin-top: 10px; /* Add some space above the button */
+}
+
+.categories-page .book-details .add-to-cart:hover {
+    background-color: #005e99; /* Darker hover */
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0; /* Adjust padding */
+    background-color: #444;
+    color: white;
+    position: static; /* Simpler footer positioning */
+    margin-top: 30px; /* More space above footer */
+    border-radius: 5px;
+}
